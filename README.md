@@ -17,7 +17,7 @@ Images are published as `elcweb/php:<version>-<flavor>` for `linux/amd64` and `l
 All images are rebuilt weekly to pick up security updates.
 
 ### Discontinued images
-These images are no longer built. Existing tags stay on Docker Hub but get no further updates:
+These images are no longer built and will be removed from Docker Hub:
 - `8.3-acc`, `8.4-acc`, `8.5-acc`
 - `5.6-apache`, `5.6-bookworm`
 
