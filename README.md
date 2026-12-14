@@ -9,6 +9,18 @@
 | 8.5 | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-apache)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-cli)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-fpm)](https://hub.docker.com/r/elcweb/php) |
 | 8.4 | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-apache)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-cli)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-fpm)](https://hub.docker.com/r/elcweb/php) |
 
+## Image tags
+Images are published as `elcweb/php:<version>-<flavor>` for `linux/amd64` and `linux/arm64`:
+- `8.5-apache`, `8.5-cli`, `8.5-fpm`
+- `8.4-apache`, `8.4-cli`, `8.4-fpm`
+
+All images are rebuilt weekly to pick up security updates.
+
+### Discontinued images
+These images are no longer built. Existing tags stay on Docker Hub but get no further updates:
+- `8.3-acc`, `8.4-acc`, `8.5-acc`
+- `5.6-apache`, `5.6-bookworm`
+
 ## Installed extensions/software
 This repo will install
 Extensions:
