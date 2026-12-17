@@ -1,7 +1,7 @@
 FROM php:8.5-apache
 
 # Validate the PHP version contains the required security fix
-RUN php -r 'if (version_compare(PHP_VERSION, "8.5.13", "<")) { fwrite(STDERR, "ERROR: PHP >= 8.5.13 required for security fix, got " . PHP_VERSION . "\n"); exit(1); }'
+RUN php -r 'if (version_compare(PHP_VERSION, "8.5.14", "<")) { fwrite(STDERR, "ERROR: PHP >= 8.5.14 required for security fix, got " . PHP_VERSION . "\n"); exit(1); }'
 
 # CVE-2026-119618 and CVE-2026-137827: mod_http2 RCEs, fixed in Apache 2.4.71
 # and 2.4.72. The php base image can lag behind trixie-security, so upgrade
