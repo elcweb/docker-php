@@ -12,6 +12,6 @@ jobs:
   build:
     uses: ./.github/workflows/docker-build.yml
     with:
-      php_versions: '["8.4", "8.5"]'
+      php_versions: '["8.4", "8.5", "8.6"]'
       flavors: '["apache", "cli", "fpm"]'
     secrets: inherit

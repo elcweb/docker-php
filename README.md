@@ -6,11 +6,13 @@
 
 | Version | Apache | CLI | FPM |
 |---|---|---|---|
+| 8.6 | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.6-apache)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.6-cli)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.6-fpm)](https://hub.docker.com/r/elcweb/php) |
 | 8.5 | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-apache)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-cli)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.5-fpm)](https://hub.docker.com/r/elcweb/php) |
 | 8.4 | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-apache)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-cli)](https://hub.docker.com/r/elcweb/php) | [![Docker Image Size](https://img.shields.io/docker/image-size/elcweb/php/8.4-fpm)](https://hub.docker.com/r/elcweb/php) |
 
 ## Image tags
 Images are published as `elcweb/php:<version>-<flavor>` for `linux/amd64` and `linux/arm64`:
+- `8.6-apache`, `8.6-cli`, `8.6-fpm`
 - `8.5-apache`, `8.5-cli`, `8.5-fpm`
 - `8.4-apache`, `8.4-cli`, `8.4-fpm`
 
