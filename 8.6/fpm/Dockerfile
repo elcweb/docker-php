@@ -6,14 +6,16 @@ RUN php -r 'if (version_compare(PHP_VERSION, "8.6.1", "<")) { fwrite(STDERR, "ER
 # install some base extensions
 # phpredis 6.3.0 does not compile against PHP 8.6. Allow the 6.4 release
 # candidates until 6.4.0 is stable; ^6.4@RC picks 6.4.0 once it is released.
+# The php:8.6 images no longer build mbstring (php:8.5 did): build it here, PHPUnit and
+# doctrine-bundle need the real extension, not symfony/polyfill-mbstring.
 RUN apt-get update \
   && apt-get install -y --only-upgrade ca-certificates \
   && update-ca-certificates \
-  && apt-get install -y libzip-dev zip unzip libicu-dev libgmp-dev libpng-dev libjpeg-dev libmagickwand-dev libsodium-dev libpq-dev \
+  && apt-get install -y libzip-dev zip unzip libicu-dev libgmp-dev libpng-dev libjpeg-dev libmagickwand-dev libsodium-dev libpq-dev libonig-dev \
   && docker-php-ext-configure intl \
   && docker-php-ext-configure gd --with-jpeg=/usr/include \
   && docker-php-ext-configure pgsql -with-pgsql=/usr/local/pgsql \
-  && docker-php-ext-install zip pdo pdo_mysql pdo_pgsql intl gmp gd sodium \
+  && docker-php-ext-install zip pdo pdo_mysql pdo_pgsql intl gmp gd sodium mbstring \
   && curl -fsSL -o /tmp/pie.phar https://github.com/php/pie/releases/latest/download/pie.phar \
   && php /tmp/pie.phar install "phpredis/phpredis:^6.4@RC" pecl/timezonedb \
   && rm /tmp/pie.phar \
